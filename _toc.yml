@@ -1,0 +1,25 @@
+format: jb-book
+root: intro
+parts:
+  - caption: "Part I: Axiomatic Foundations of Algebra and Geometry"
+    chapters:
+      - file: 01_overview
+      - file: 02_frame_coxeter_hopf
+  - caption: "Part II: Reconstruction of Modern Physics"
+    chapters:
+      - file: 03_standard_model
+      - file: 04_general_relativity
+  - caption: "Part III: Genesis and Circulation of the Cosmos"
+    chapters:
+      - file: 05_self_loop_cosmology
+      - file: 06_cmb_reinterpretation
+      - file: 07_cosmic_web_h4
+      - file: 08_big_bang_reinterpretation
+  - caption: "Part IV: Solar System, Life, and Spatial Perception"
+    chapters:
+      - file: 09_solar_plasma
+      - file: 10_observer_conclusion
+  - caption: "Appendices and References"
+    chapters:
+      - file: appendix_stellar_lock
+      - file: references
