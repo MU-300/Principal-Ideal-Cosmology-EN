@@ -1,0 +1,26 @@
+title: "Principal Ideal Cosmology: Discrete Algebraic Architecture via Orthogonal Projections, Coxeter Groups, and Hopf Bundles"
+author: "Moriaki Mizuno"
+copyright: "2026"
+logo: ""
+
+execute:
+  execute_notebooks: off
+
+html:
+  use_issues_button: true
+  use_repository_button: true
+  extra_navbar: ""
+
+repository:
+  url: https://github.com/MU-300/Principal-Ideal-Cosmology-EN
+  path_to_book: ""
+  branch: main
+
+sphinx:
+  extra_extensions:
+    - sphinx_proof
+  config:
+    language: en
+    html_static_path: ['_static']
+    html_css_files:
+      - custom.css
