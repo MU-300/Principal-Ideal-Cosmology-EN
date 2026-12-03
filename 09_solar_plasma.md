@@ -34,6 +34,21 @@ A striking geometric feature in the outer planetary domain is the **extreme axia
 2. **Closure of the Solar System Periphery (Kuiper Belt and Heliopause):**
    Uranus's roughly $90^\circ$ inclination (together with the retrograde orbit of the Neptune–Triton system) is the geometric imprint of the **orthogonal impedance-matching surface (the foldback boundary $P_1 P_2 = 0$)** where the local closed principal-ideal space of the Solar System interfaces with the external galactic filament space ($E_8 \to H_4$ background).
 
+### 9.2.3 Orthogonal Projection Architecture of the Solar System and Hopf Unwinding (Overview)
+
+The hierarchical organization of the Solar System (four inner terrestrial bodies, the Main Asteroid Belt, and four outer giant planets) and the orthogonal axial orientation at the outer boundary (Uranus) described above emerge deterministically from pure non-metric algebraic projection descent from higher-dimensional symmetries ($E_8 / H_4 / F_4$), without invoking stochastic collisions or continuous metric dynamics.
+
+1. **Dual Orthogonal Split of the $F_4$ 24-Cell ($8 + 16 = 24$):**  
+   The 24 vertices of the source 24-cell decompose orthogonally into an 8-vertex localized component (16-cell, $P_2$) and a 16-vertex non-local rotational component (8-cell, $P_1$). Half-projection into 3D space yields the symmetric "4 + 4" planetary nodes separated by a self-dual boundary wall.
+2. **Barycentric Offset and Boundary Apoptosis:**  
+   The dynamical offset between the central $H_4$ lock (Sun) and the first external node (Jupiter) enforces discrete cyclic resonance ($C_n$). Degrees of freedom failing to synchronize across the dual boundary undergo destructive interference and spontaneous elimination (apoptosis), manifesting as the Main Asteroid Belt and Kirkwood gaps.
+3. **3D Observation as Hopf Unwinding:**  
+   Planetary revolution and rotation represent the frame-by-frame rotational unwinding of static Hopf fibration topology ($S^1 \hookrightarrow S^3 \to S^2$) perceived by 3D observers. At the terminal outer boundary (Uranus), fiber twist unfolds completely into the tangent plane of the base space, directly exposing the orthogonal structure ($P_1 \perp P_2$) of the source manifold.
+
+> **Full Whitepaper & Non-Metric Simulation Code (CC0 1.0):**  
+> The complete mathematical formulation, non-metric Python simulation, and bilingual whitepaper are available in the dedicated repository:  
+> [Solar-System-Orthogonal-Projection-Architecture (GitHub Repository)](https://github.com/MU-300/Solar-System-Orthogonal-Projection-Architecture)
+
 ---
 
 ## 9.3 Discrete Phase-Lock Architecture of the Sun and the PP Chain (24-Step Base and 720-Frame Cycle)
