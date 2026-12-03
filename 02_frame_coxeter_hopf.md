@@ -1,4 +1,4 @@
-# Chapter 2: Cyclic Frame Rates $C_n$, Coxeter Groups, and Hopf Bundles
+# Chapter 2: Frame Rate $C_n$, Coxeter Groups, and the Hopf Fibration
 
 - **Author:** Moriaki Mizuno
 - **License:** CC0 1.0 Universal (Public Domain)
@@ -8,50 +8,144 @@
 
 ## 2.1 Frame Rate via Cyclic Group $C_n$ and Derivation of Double-Slit Interference
 
-As stated in Chapter 1, this book relinquishes externally imposed continuous time $t$ and describes all dynamics through **discrete phase-update steps (frame rate $C_n$)** ticked by the quotient ring $\mathbb{Z}/(n) \cong C_n$ of a principal ideal $(n)$.
+As introduced in Chapter 1, this monograph abandons externally given continuous time $t$ and describes all dynamics through **discrete phase-update steps (frame rate $C_n$)** ticked by the quotient ring $\mathbb{Z}/(n) \cong C_n$ of a principal ideal $(n)$.
 
-### 2.1.1 Discrete Phase Sampling and the True Nature of "Probability Waves"
+### 2.1.1 Discrete Phase Sampling and the Reality of "Probability Waves"
 
-In the cyclic group $C_n$ of order $n$, a single period is quantized into $n$ discrete steps, and the minimal phase step (resolution corresponding to the Planck scale) is fixed at $\Delta\theta = \frac{2\pi}{n}$. In higher-dimensional spaces (such as the quaternion phase space on $S^3$), state vectors do not fluctuate continuously; rather, they step deterministically along the orbit of $C_n$ on every pulse of the reference clock ($\pm 1$).
+In a cyclic group $C_n$ of order $n$, one full cycle is quantized into $n$ discrete steps, fixing the minimal phase resolution (analogous to the Planck scale) at $\Delta\theta = \frac{2\pi}{n}$. Within higher-dimensional spaces (such as the quaternion phase space on $S^3$), state vectors do not fluctuate continuously; instead, they step deterministically along $C_n$ orbits at every pulse of the reference clock ($\pm 1$).
 
-However, when an observer projects down into lower-dimensional real space $P_1$ for observation, the internal phase degrees of freedom of the orthogonal complement $P_2$ collapse along the line of sight, and an entire cycle of the rapid cyclic frame rate $C_n$ is integrated as **phase averaging (sampling afterimage)**. In other words, the interference and density patterns observed in quantum mechanics as "superposition of probability amplitudes," "electron clouds," or "wavefunctions" are projective effects produced when deterministic discrete rotational phases in four or more dimensions are folded down into three dimensions.
+However, when an observer projects down onto a lower-dimensional real space $P_1$, the internal phase degrees of freedom in the orthogonal complement $P_2$ collapse along the line of sight, integrating an entire cycle of the rapid cyclic frame rate $C_n$ as **phase averaging (sampling afterimage)**. Thus, the density patterns observed in quantum mechanics as "superposition of probability amplitudes" or "electron clouds / wavefunctions" are projective effects produced when deterministic discrete rotations in four or more dimensions fold into 3D space.
 
-### 2.1.2 Purely Algebraic Formulation of Double-Slit Interference (Dimensionless Lattice Step Ratios and Projective Norms)
+### 2.1.2 Purely Algebraic Formulation of Double-Slit Interference (Dimensionless Lattice Step Ratios and Projective Norm)
 
-Conventional quantum mechanics explains the interference fringes of the double-slit experiment via the "superposition of probability wavefunctions" and "wave–particle duality." In contrast, the present model uses neither continuous wavelength $\lambda$ nor continuous time $t$; at the exact same axiomatic level from which gravity is derived via dimensionless gear ratios in Chapter 4, it rigorously computes the interference intensity distribution solely from **dimensionless lattice step ratios and orthogonal projection ($P_1 + P_2 = 1$)**.
+Conventional quantum mechanics explains double-slit interference fringes through "superposition of probabilistic wavefunctions" or "wave-particle duality." In contrast, the present model uses neither continuous wavelength $\lambda$ nor continuous time $t$. At the exact same non-metric level used in Chapter 4 to derive gravity from dimensionless gear ratios, the interference intensity distribution is derived strictly from **dimensionless lattice step ratios and orthogonal projection ($P_1 + P_2 = 1$)**.
 
-#### 1. Dimensionless Geometric Parameters and Calculation of Path Phase Difference $\Delta\Phi(x)$
+#### 1. Dimensionless Geometric Parameters and Path Phase Difference $\Delta\Phi(x)$
 
-We define the double-slit and screen system arranged in observation space $P_1$ entirely in terms of dimensionless discrete lattice step counts without invoking any external ruler:
+The double-slit and observation screen system arranged on $P_1$ is defined entirely in dimensionless discrete lattice step counts without any external ruler:
 
-- **Slit Separation:** Dimensionless step count $d$ between the two transmission nodes in $P_1$ space
-- **Slit-to-Screen Distance:** Dimensionless step count $L$ to the $P_1$ imaging plane ($L \gg d$)
-- **Cyclic Frame Rate:** Cyclic group $C_n$ of order $n$ (discrete phase-angle step per cycle is $\Delta\theta = \frac{2\pi}{n}$)
+- **Slit spacing:** Dimensionless step count $d$ between the two transmission nodes on $P_1$
+- **Slit-to-screen distance:** Dimensionless step count $L$ to the $P_1$ imaging plane ($L \gg d$)
+- **Cyclic frame rate:** Cyclic group $C_n$ of order $n$ (single-cycle discrete phase step $\Delta\theta = \frac{2\pi}{n}$)
 
-Letting $x$ denote the dimensionless lattice coordinate measured from the screen center, the difference $\Delta N(x)$ in discrete frame step counts required to reach point $x$ on the screen from Slit A versus Slit B is determined as a pure geometric path difference (dimensionless ratio):
+Taking $x$ as the dimensionless lattice coordinate measured from the screen center, the difference in discrete frame step counts $\Delta N(x)$ required to reach screen point $x$ from Slit A and Slit B is determined purely as a geometric path-length ratio:
 
 $$\Delta N(x) = \frac{d \cdot x}{L}$$
 
-Accordingly, between the quaternion states carried along the phase channel $P_2$ (phase rotations $q_A, q_B \in S^3$ along Hopf fibers), a discrete phase difference $\Delta\Phi(x)$ generated by the cyclic group $C_n$ arises:
+Accordingly, between the quaternion states carried along the $P_2$ phase channel (phase rotations $q_A, q_B \in S^3$ on Hopf fibers), a discrete phase difference $\Delta\Phi(x)$ generated by $C_n$ arises:
 
 $$\Delta\Phi(x) = \frac{2\pi}{n} \, \Delta N(x) = \frac{2\pi d \, x}{n L}$$
 
 #### 2. Projective Norm and Phase Averaging on the Orthogonal Projection $P_1$ Screen
 
-On the observation screen ($P_1$ space), the projective norm $\Vert{} P_1(q_A + q_B) \Vert{}^2$ of the superposed quaternion states from the two paths is phase-averaged (sampled and integrated) over one full cycle ($k = 0, 1, \dots, n-1$) of the cyclic frame period $C_n$ to form the image:
+On the observation screen ($P_1$ space), the projective norm $\Vert{} P_1(q_A + q_B) \Vert{}^2$ of the superposed two-path quaternion states is phase-averaged (sampled) over one full cycle ($k = 0, 1, \dots, n-1$) of the cyclic frame period $C_n$ to form the image:
 
 $$I(x) = \frac{1}{n} \sum_{k=0}^{n-1} \left\Vert{} P_1 \left( e^{i \frac{2\pi k}{n}} + e^{i \left(\frac{2\pi k}{n} + \Delta\Phi(x)\right)} \right) \right\Vert{}^2 = 2 I_0 \left( 1 + \cos \Delta\Phi(x) \right) = 4 I_0 \cos^2 \left( \frac{\pi d \, x}{n L} \right)$$
 
-From this projective norm formula, both bright/dark interference fringes and the "disappearance of fringes upon which-path measurement" follow not as wave paradoxes, but as inevitable consequences of the orthogonal projection axioms:
+From this projective norm formula, both bright/dark interference fringes and the "disappearance of fringes upon observation" follow as inevitable consequences of the orthogonal projection axioms:
 
 | Condition on the Screen | Dimensionless Lattice Ratio Condition | Geometric Reality in $P_1 + P_2 = 1$ Space |
 | :--- | :--- | :--- |
-| **Bright Fringe (Maximal Imaging)** | $\dfrac{d \cdot x}{n L} = m \quad (m \in \mathbb{Z})$ | Phase rotations of both paths synchronize at an integer multiple of the $C_n$ period, projecting all components into observation space $P_1$. |
-| **Dark Fringe (Destructive Cancellation)** | $\dfrac{d \cdot x}{n L} = m + \dfrac{1}{2}$ | The quaternions of the two paths become antipodal ($q_B = -q_A$) and cancel out, shifting all degrees of freedom into the orthogonal complement $P_2$ ($P_1(q_A + q_B) = 0$). |
+| **Bright Fringe (Maximal Imaging)** | $\dfrac{d \cdot x}{n L} = m \quad (m \in \mathbb{Z})$ | Phase rotations of both paths synchronize at an integer period of $C_n$, projecting all components into observation space $P_1$. |
+| **Dark Fringe (Destructive Cancellation)** | $\dfrac{d \cdot x}{n L} = m + \dfrac{1}{2}$ | The quaternions of the two paths become antipodal ($q_B = -q_A$) and cancel, shifting all degrees of freedom into the orthogonal complement $P_2$ ($P_1(q_A + q_B) = 0$). |
 | **Which-Path Detection (Fringe Erasure)** | Enforcing $P_1$ projection at slit passage | By the orthogonality axiom $P_1 P_2 = 0$, the relative phase memory $\Delta\Phi(x)$ in the $P_2$ phase channel undergoes apoptosis (erasure), collapsing into a simple sum of independent sampling distributions $2I_0$. |
 
 ```{figure} images/cn_sampling_afterimage.png
 :name: fig-cn-sampling-afterimage
 :width: 95%
 
-**Figure 2.1: Emergence of double-slit interference patterns via discrete phase sampling of cyclic frame rate $C_n$ and $P_1$ projective afterimages.** Without assuming continuous wave equations or Copenhagen probabilistic collapse, bright and dark interference fringes are inevitably reproduced solely from the $C_n$ rotational phase difference along two discrete phase paths (Slits A and B) and averaging under orthogonal projection $P_1$.
+**Figure 2.1: Emergence of double-slit interference patterns via discrete phase sampling of cyclic frame rate $C_n$ and $P_1$ projective afterimages.** Without assuming continuous wave equations or Copenhagen probabilistic collapse, bright and dark interference fringes are inevitably reproduced via phase difference along two discrete phase paths (Slits A and B) and averaging under orthogonal projection $P_1$.
+```
+
+As shown in {numref}`fig-cn-sampling-afterimage`, interference fringes in the double-slit experiment do not arise because a particle is a mysterious wave passing through two holes simultaneously.
+
+Rather, the two slits define discrete boundary conditions specifying two phase paths (corresponding to $C_n$ phase shifts $\Delta k$ from path-length difference) descending from the higher-dimensional phase space $P_2$ into real space $P_1$. Even a single quantum (discrete step) is sampled and retrieved according to frame rate $C_n$ in synchronization with lattice nodes of the background field $P_2 = 1 - P_1$. As multiple projection histories (afterimages) accumulate on the $P_1$ screen, constructive nodes at integer phase multiples and orthogonally canceled nodes at half-integer multiples ($\pi$ inversion) emerge as interference fringes.
+
+### 2.1.3 Non-Commutativity, Path-Dependent Uniqueness, and the Catalan Observation Filter
+
+Because phase operators in quaternion space are non-commutative ($A B \neq B A$), permuting the order of frame updates introduces a local phase skew. However, this skew is absorbed via twist compensation by the 24 Hurwitz units and settled as a Möbius transformation on a closed phase circle (Conway & Smith, *On Quaternions and Octonions*, Section 5.4).
+
+Consequently, while unique factorization appears lost when inspecting only the total product, **fixing a single path (an ordered sequence of prime steps) ticked by frame rate $C_n$ determines its factorization uniquely up to the 24 Hurwitz units (path-dependent uniqueness)**. Furthermore, when counting degeneracy of branching through the real-space $P_1$ filter (Lipschitz integers) while concealing $P_2$ (half-integer channels), **Catalan polynomials $C_k(x)$** naturally emerge to demodulate non-associative grouping complexity, bridging directly into the non-associative structure of 8-dimensional octonions.
+
+---
+
+## 2.2 Quaternions, Octonions, and the Complete Classification of Finite Coxeter Groups
+
+Finite reflection groups (finite Coxeter groups) generated by compositions of mirror reflections emerging from the Zero Seat were classified completely without exception by H. S. M. Coxeter in 1934. Every discrete symmetry appearing in the cosmos reduces strictly to one of the following four infinite families or six exceptional node diagrams (Coxeter diagrams):
+
+| Family Type | Diagram (Coxeter Group) | Mirror Intersection Angles & Structural Features | Geometric Reality (Higher-Dimensional Polytopes & Symmetries) |
+| :--- | :--- | :--- | :--- |
+| **Infinite Families** | $A_n$ ($n \ge 1$) | Linear chain (all $60^\circ$) | Symmetries of regular simplices (triangle $A_2$, tetrahedron $A_3$, etc.) |
+| | $B_n / C_n$ ($n \ge 2$) | Terminal branch with $45^\circ$ (label 4) | Hypercubes and orthoplexes (orthogonal coordinate symmetries) |
+| | $D_n$ ($n \ge 4$) | Y-shaped bifurcation at one end (all $60^\circ$) | Demihypercubes ($D_4$ forms the triality core of the 24-cell) |
+| | $I_2(m)$ ($m \ge 3$) | Two nodes with label $m$ ($180^\circ / m$) | Dihedral groups of regular $m$-gons ($I_2(5)$ is the regular pentagon) |
+| **Exceptional Types** | $E_8 \supset E_7 \supset E_6$ | Asymmetric Y-branch arm lengths ($60^\circ$) | Maximal exceptional symmetries in 8D, 7D, and 6D ($E_8$ at the apex) |
+| | $F_4$ | 4-node chain with central $45^\circ$ (label 4) | Self-dual 4D "24-cell" (24 Hurwitz units) |
+| | $H_4 \supset H_3 \supset H_2$ | Terminal $36^\circ$ (label 5, golden ratio $\phi$) | 4D "600-cell" and 3D "dodecahedron / icosahedron" |
+| | $G_2$ | Two nodes with label 6 ($30^\circ$) | Regular hexagon / hexagram (automorphism group of octonions $\mathrm{Aut}(\mathbb{O})$) |
+
+### 2.2.1 The "Folding" Tree from the $E_8$ Apex
+
+Starting from the 8-dimensional maximal symmetry $E_8$ (240 roots) at the apex, applying quotient identifications of symmetric Dynkin branches (Folding) and orthogonal projection bifurcates the hierarchy into two primary pathways:
+
+1. **Non-Crystallographic / Golden-Ratio Pathway ($E_8 \to H_4 \to H_3 \to I_2(5)$):**  
+   Orthogonally projecting the 240 vertices of $E_8$ into 4D space via the golden ratio $\phi = \frac{1+\sqrt{5}}{2}$ folds the lattice directly—without passing through a flat crystallographic lattice ($K = 0$)—into the dual structure ($H_4 \oplus \phi H_4$) of the 4-dimensional **600-cell ($H_4$, 120 vertices)**. Descending further into 3D space projects the icosahedron/dodecahedron ($H_3$) and five-fold symmetries ($I_2(5)$).
+2. **Crystallographic / Affine Pathway ($E_8 \to E_6 \to F_4 \to D_4 / G_2$):**  
+   Folding while preserving integer and half-integer lattice structures converges via 6D $E_6$ into the 4-dimensional **24-cell ($F_4$, 24 vertices)**, which further unfolds via three-fold quotient operations into the octonion automorphism group $G_2$ and the triality core $D_4$.
+
+---
+
+## 2.3 Three Families (Projective, Double, Single) and the Double-Cover Hierarchy
+
+Projection from the 4-dimensional hypersphere $S^3$ (unit quaternion group $\mathrm{Spin}(3) \cong SU(2)$) to the 3D rotation group $SO(3) \cong S^3 / \lbrace \pm 1 \rbrace$ is an **index-2 quotient operation** by the central kernel $\mathbb{Z}_2 = \lbrace +1, -1 \rbrace$. Depending on how this kernel is treated, finite group hierarchies divide into three families:
+
+- **Single Groups (3D Real-Space Rotation Groups: $A_4 \cong T_{12}$):**  
+  Removing orientation-reversing odd permutations (reflections) from the full tetrahedral reflection group $A_3$ (order 24) by an index-2 quotient yields the **alternating group $A_4$ (Conway notation: $T_{12}$)** of order 12, comprising all orientation-preserving rotations in 3D space. With semidirect product structure $A_4 \cong V_4 \rtimes C_3$, it serves as the minimal self-dual rotational seed in 3D space.
+- **Double Groups (Spin Double Covers: $2T \to D_4 \to E_8$):**  
+  Lifting the single group $T_{12}$ (order 12) into spin space on $S^3$ to distinguish $360^\circ$ rotation ($-1$) from $720^\circ$ rotation ($+1$) yields the **binary tetrahedral group $2T \cong SL_2(\mathbb{F}_3)$** of order 24. These 24 elements are precisely the 24 Hurwitz units (vertices of the 24-cell $F_4$), providing the direct scaffolding that winds upward through triality ($D_4$) into 8-dimensional $E_8$.
+- **Projective Families (Composite Order and Index Structures):**  
+  The core subgroup $[H]$ always carries positive sign ($+H$) to preserve the identity element $1$, while cosets involving inversion carry negative sign ($-G$), maintaining parity closure as composite structures $+H - G$.
+
+---
+
+## 2.4 Dimensional Descent and Fiber Architecture via the Hopf Fibration ($S^1 \hookrightarrow S^3 \to S^2$)
+
+Dimensional descent from the 4-dimensional hypersphere $S^3$ into 3D space (and onto the base space $S^2$) is geometrically governed by the **Hopf fibration** ($S^1 \hookrightarrow S^3 \to S^2$).
+
+Acting on unit quaternions $q \in S^3$ with phase rotations along a fixed imaginary axis (such as $i$) via $q \mapsto e^{i\theta} q$ (left cosets) or $q \mapsto q e^{-i\theta}$ (right cosets) partitions the entirety of $S^3$ without gaps into mutually disjoint circular fibers $S^1$ (Clifford parallels). Upon stereographic projection into 3D space, every circular fiber links once with every other fiber (Hopf links), weaving nested families of coaxial tori.
+
+#### Role of the Hopf Fibration in Dimensional Descent and the Emergence of "Geometric Play" (Overview)
+
+During dimensional descent from the 4-dimensional hypersphere $S^3$ into 3D space, the Hopf fibration ($S^1 \hookrightarrow S^3 \to S^2$) fulfills a dual ontological function governed by the orthogonal projection law ($P_1 + P_2 = 1, \, P_1 P_2 = 0$):
+
+1. **Bundling of Raw Phase Freedom (Algebraic Structural Rounding):**  
+   As dimensional descent proceeds, the Hopf fibration bundles unrestrained higher-dimensional phase degrees of freedom into coherent 1-dimensional fibers (Clifford parallels), condensing them into the periodic architecture of the **invariant skeleton ($P_1$ — universal archetypes and principal ideal generators)**.
+2. **Protection of "Geometric Play" ($P_2 = 1 - P_1$) via Non-Trivial Twist:**  
+   Because the Hopf bundle possesses non-trivial topological twist, it cannot be flattened completely ($P_2 = 0$). This irreducible residual layer ($P_2$) persists inside 3D observation as a bounded phase-space tolerance margin—**Geometric Play**—generating quantum probability spread, orbital eccentricity, and individual variations in flowering plants and butterflies without losing structural integrity.
+
+> **Full Whitepaper & Non-Metric Simulation Code (CC0 1.0):**  
+> The complete ontological formulation, non-metric Python simulation, and bilingual whitepaper are available in the dedicated repository:  
+> [Dimensional-Descent-And-Geometric-Play (GitHub Repository)](https://github.com/MU-300/Dimensional-Descent-And-Geometric-Play)
+
+### 2.4.1 Fiber Evolution from the 24-Cell ($F_4$) to the 600-Cell ($H_4$)
+
+```{figure} images/h4_hopf_simulation.png
+:name: fig-h4-hopf-simulation
+:width: 95%
+
+**Figure 2.2: Stereographic Hopf fibration projection of the 4-dimensional 600-cell ($H_4$, 120 vertices).** The 120 icosian units partition into 12 Clifford parallel circles of 10 vertices each (regular decagons $C_{10}$), corresponding to the 12 vertices of an icosahedron on the base space $S^2$ (1 central axis + 5 inner torus fibers + 5 outer torus fibers + 1 equatorial great circle).
+```
+
+Arranging discrete polytope vertices along Hopf fibers quantizes both the number of fibers and the vertex count per fiber according to the symmetry hierarchy:
+
+| Geometric Structure (Coxeter Group) | Total Vertices | Vertices per Fiber | Number of Fibers | Projected Polyhedron on Base $S^2$ |
+| :--- | :--- | :--- | :--- | :--- |
+| **24-Cell ($F_4$) — $C_4$ Partition** | $24$ vertices | $4$ vertices (square $C_4$) | $6$ fibers | Octahedron ($6$ vertices) |
+| **24-Cell ($F_4$) — $C_6$ Partition** | $24$ vertices | $6$ vertices (hexagon $C_6$) | $4$ fibers | Tetrahedron ($4$ vertices) |
+| **600-Cell ($H_4$) — $C_{10}$ Partition** | $120$ vertices ($24 \times 5$) | $10$ vertices (decagon $C_{10}$) | $12$ fibers | Icosahedron ($12$ vertices) |
+
+Sequentially applying the order-5 golden-ratio rotation operator $\xi = \frac{1}{2}(\phi + \phi^{-1}i + j)$ to the 24 Hurwitz units of the 24-cell superimposes five vertex-disjoint copies of the 24-cell, completing the 120 icosian units (binary icosahedral group $2I \cong H_4$):
+
+$$2I = \bigcup_{k=0}^{4} \xi^k (2T) \quad \Longrightarrow \quad 5 \times 24 = 120\text{ vertices}$$
+
+In the Hopf bundle structure of the 600-cell shown in {numref}`fig-h4-hopf-simulation`, **the five 24-cells (24 vertices each) act as the weft** while **the twelve decagonal Hopf fibers (10 vertices each) act as the warp**, interlocking at every intersection by sharing antipodal vertex pairs ($\pm q$: $5 \times 12 \times 2 = 120$). This high-density topological weave forms the geometric matrix underlying elementary particles, atomic shell hierarchies, and cosmic-scale phase locking developed in the subsequent chapters.
