@@ -52,7 +52,7 @@ By injecting half-integer shifts into the central interstices of the lattice and
 
 ## 1.3 Definition of the Immobile Nucleus ("The Zero Seat")
 
-In conventional metric science, the "origin $(0, 0)$" is merely a relative tick mark (label) placed for human convenience to measure differences. In contrast, we define the central core of the present framework as **"The Immobile Nucleus" (the Zero Seat)**.
+In conventional metric science, the "origin $(0, 0)$" is merely a relative tick mark (label) placed for convenience to measure differences. In contrast, we define the central core of the present framework as **"The Immobile Nucleus" (the Zero Seat)**.
 
 The Zero Seat is not a passive partition that merely separates plus from minus or front from back. It is an **absolutely immobile anchor that encompasses and holds within itself the very reflection and involution operation ($\sigma(x) = -x$) carried by the one-dimensional orthogonal group $O(1) \cong \lbrace +1, -1 \rbrace$**.
 
@@ -60,7 +60,7 @@ No matter how many times reflection mappings are iterated, the fulcrum itself ne
 
 ---
 
-## 1.4 Relinquishing Three Human-Imposed Assumptions
+## 1.4 Relinquishing Three Assumptions
 
 To derive the blueprint of the cosmos directly from pure algebra, this book completely eliminates the following three premises from its axiomatic system:
 
