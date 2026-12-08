@@ -1,3 +1,5 @@
+![Principal Ideal Cosmology](images/principal_ideal_cosmology_cover.png)
+
 # Principal Ideal Cosmology
 
 **— Discrete Algebraic Architecture via Orthogonal Projections, Coxeter Groups, and Hopf Bundles —**
