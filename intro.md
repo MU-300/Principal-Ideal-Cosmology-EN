@@ -6,6 +6,12 @@
 
 * **Japanese Edition**: [日本語版（単項イデアルによる数理モデル宇宙論）](https://mu-300.github.io/Principal-Ideal-Cosmology/)
 * **Author**: Moriaki Mizuno
+> **研究手法と検証体制について / Note on Methodology & AI-Assisted Verification:**
+> 本理論の核心的着想・公理系・宇宙論的枠組み（単項イデアルによる直交射影  $P_1 + P_2 = 1$ 、離散周期  $C_{10}$  に基づく位相折り畳みと再展開サイクル等）はすべて著者（Moriaki Mizuno）の独創によるものです。その上で、各命題の代数的整合性の点検、Pythonによる離散座標・群論シミュレーションの実装、図式化、および日英バイリンガル文書化のプロセスにおいて、AI（Gemini）による考察サポートおよび数値検証を活用しています。
+>
+> All core theoretical concepts, axioms, and the overarching cosmological framework presented in this work—including orthogonal projection via principal ideals ($P_1 + P_2 = 1$) and the bidirectional Phase Folding/Unfolding cycle governed by discrete period $C_{10}$—are the original work of the author (Moriaki Mizuno / MU-300). Throughout the development process, AI (Gemini) was utilized as a collaborative analytical and verification assistant for checking algebraic consistency, implementing Python numerical/group-theoretic simulations, generating diagrams, and standardizing bilingual documentation.
+
+
 * **License**: CC0 1.0 Universal (Public Domain)
 
 ---
