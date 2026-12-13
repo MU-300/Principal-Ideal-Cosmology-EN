@@ -1,4 +1,4 @@
-![Principal Ideal Cosmology](images/principal_ideal_cosmology_cover.png)
+![Principal Ideal Cosmology](images/principal_ideal_cosmology_cover.jpg)
 
 # Principal Ideal Cosmology
 
