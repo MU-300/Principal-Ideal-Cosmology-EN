@@ -1,6 +1,7 @@
 # Chapter 1: Overview of the Mathematical Model — Why "Principal Ideals"?
 
 - **Author:** Moriaki Mizuno
+- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25478161.svg)](https://doi.org/10.5281/zenodo.25478161)
 - **License:** CC0 1.0 Universal (Public Domain)
 
 ---
