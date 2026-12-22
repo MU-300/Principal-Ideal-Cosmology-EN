@@ -173,3 +173,20 @@ What conventional astronomy expresses as "approximately $43$ arcseconds per cent
 :width: 95%
 
 **Figure 4.1: Perihelion precession of Mercury driven by the gradient of the projective Gram matrix $G_{ij}$ and non-commutative $C_n$ holonomy.** (Left) Precession of the elliptical semi-major axis accompanying discrete phase-step updates (coupling coefficient $\kappa$ exaggerated for visualization). (Right) Linear scaling of the cumulative perihelion precession angle versus Mercury's revolution count $N$, reproducing $43.0\text{ arcsec}$ at the Earth–Mercury orbital period ratio (gear ratio $4.152 \times 100 \approx 415.2$ cycles).
+```
+
+> **Note (Verification via Pure Discrete Simulation):**  
+> In the left panel of this figure, the precessing elliptical orbit is rendered as a continuous line for intuitive comprehension of the phase geometry. For the verification simulation and figure (`mercury_pure_c10_precession.png`) demonstrating that perihelion precession emerges strictly from pure discrete $C_{10}$ cyclic steps—without continuous interpolation or external holonomy shifts—please refer to the dedicated repositories (`Solar-System-Orthogonal-Projection-Architecture` / `Solar-System-A4-Zero-Residue-Root-Diagram`) and their Zenodo archive (`v1.1.0`).
+
+---
+
+## 4.6 Discussion: Complete Unification of Quantum and Gravitational Phenomena
+
+The **double-slit interference phenomenon** derived in Chapter 2 (Figure 2.1), along with the **light deflection angle and Mercury's perihelion precession** derived in this chapter, have traditionally been divided in modern physics into two mutually contradictory theoretical frameworks: "quantum mechanics (probability and wavefunctions)" and "general relativity (continuous spacetime and Riemannian metrics)."
+
+In the mathematical model of this book, however, both are simply **different cross-sections of discrete holonomy governed by the cyclic frame rate $C_n$ and orthogonal projection ($P_1 + P_2 = 1$) on a high-dimensional lattice spanned by the generators of a principal ideal**.
+
+- **Micro Limit (Slit Boundary):** The $C_n$ phase difference between two discrete phase paths is averaged on the $P_1$ screen, forming interference fringes.
+- **Macro Limit (Massive Node):** The non-commutative skew of $C_n$ holonomy along the gradient of the projective Gram matrix $G_{ij}$ accumulates, producing light deflection and the perihelion precession of elliptical orbits.
+
+In other words, there is no need to tack on ad hoc hypotheses such as "quantization of gravitons" or "compactification of extra dimensions" to unify quantum mechanics and gravity; **both coexist within a single discrete algebraic system from the very beginning**.
