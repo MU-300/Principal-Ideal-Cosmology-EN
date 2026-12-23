@@ -3,7 +3,8 @@
 - **Author:** Moriaki Mizuno
 - **License:** CC0 1.0 Universal (Public Domain)
 - **Corresponding Figure:** `images/mercury_perihelion_precession.png`
-
+> **Note on Structural Singularity Avoidance:**  
+> Rather than presenting empirical claims or ad hoc quantum corrections, this chapter addresses singularity avoidance purely as **mathematical consistency**: under orthogonal projection ($P_1 + P_2 = 1,\; P_1 P_2 = 0$) and the discrete cyclic group $C_n$, divergences do not structurally arise. The boundary state $(P_1, P_2) = (0, 1)$ is not a terminal singularity, but a cyclic refolding point initiating the next period.
 ---
 
 ## 4.1 Introduction: Relinquishing the Riemannian Metric $g_{ij}$ and "Curved Continuous Spacetime"
