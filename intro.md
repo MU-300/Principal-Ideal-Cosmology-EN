@@ -13,6 +13,10 @@
 
 
 * **License**: CC0 1.0 Universal (Public Domain)
+> **Disclaimer / 免責事項（無保証）：**  
+> This work is provided **"AS IS"**, without warranty of any kind, express or implied, under CC0 1.0 Universal. The author assumes no liability for any damages or consequences arising from the use of this theoretical framework, documents, or simulation code.  
+> 本成果物（理論体系・文書・シミュレーションコード）は CC0 1.0 Universal に基づき **「現状有姿（AS IS）」かつ無保証** で提供されます。著者は、本内容の利用または参照によって生じたいかなる損害や結果についても一切の責任を負いません。
+
 
 ---
 
