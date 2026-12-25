@@ -88,7 +88,7 @@ What continuous Riemannian geometry calls "spatial curvature" translates complet
 Whereas crystallographic root systems ($E_8 \to \tilde{E}_8$) must always pass through a flat crystallographic wall of $K = 0$ between $K < 0$ and $K > 0$, the **non-crystallographic Coxeter group $H_4$ ($[5,3,3]$)**, which embeds the golden ratio $\phi = \frac{1+\sqrt{5}}{2}$, **possesses no affine crystal lattice ($K = 0$)**.
 
 As a result, the negative-curvature domain ($K < 0$) of the compact hyperbolic group ($[5,3,3,3]$, formed by adding one node to finite $H_4$) and the positive-curvature regular 600-cell ($H_4 \subset S^3$, $K > 0$) form a **geometric shortcut that leaps directly over the critical gate ($K = 0$)**, folding phases back across the fulcrum of orthogonal projection $P_1 + P_2 = 1$. This orthogonal bypass mechanism provides the algebraic foundation allowing positive-curvature matter condensation nuclei (galaxies and stellar systems) to dot discretely within a vast negative-curvature background (large-scale cosmic voids).
-
+> **Supplementary Note Reference:** For the two-tier structure defining the dimensionless coupling ratio $\kappa$ (Tier 1: pure integer ratios and phase-excess coefficients $3\pi$ and $2$ independent of units or metrics; Tier 2: projection into 4D observational space and single calibration) and the structural correspondence table with differential geometry (general relativity), see [Supplementary Note: Integer Structure of Gear Ratios and Single Calibration](./ch04_gear_ratio_note.md).
 ---
 
 ## 4.4 Discrete Holonomy of Cyclic Group $C_n$ and Derivation of the Deflection Angle of Light
