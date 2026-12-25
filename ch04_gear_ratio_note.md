@@ -56,14 +56,14 @@ Note that this table does not claim to replace or negate general relativity; rat
 | **Fundamental Framework** | Continuous spacetime (4D manifold) and metric tensor $g_{\mu\nu}$ | Orthogonal projection decomposition $P_1 + P_2 = 1$ ($P_1 P_2 = 0$) and cyclic group $C_n$ |
 | **Treatment of "Time"** | Continuous parameter $t$ (proper time $\tau$) | Discrete steps (frame rate / cyclic rotation $C_n$) |
 | **Reference Inner Product / Angle** | Metric tensor $g_{ij}$ | Projection Gram matrix $G_{ij}$ |
-| **Single-Step Connection Rule** | Christoffel connection coefficients $\Gamma^\lambda_{\mu\nu}$ | Transition operator $\mathcal{M}_n = P_1 U_n P_1$ (linking rule under changing $G_{ij}$) |
+| **Single-Step Connection Rule** | Christoffel connection coefficients $\Gamma^\lambda_{\mu\nu}$ | Transition operator $\mathcal{M}n = P_1 U_n P_1$ (linking rule under changing $G_{ij}$) |
 | **Irreducible True Distortion** | Riemann curvature tensor $R^\rho_{\sigma\mu\nu}$ | Curvature index $K$ (non-commutativity / bias of $G_{ij}$) |
 | **Representation of Central Body (Sun)** | Mass $M$ and gravitational constant $G$ ($r_s = \frac{2GM}{c^2}$) | Local bias of $G_{ij}$ formed by the reference lock ($N_{\text{sun}} = 720$ frames) |
 | **Light (Null Trajectory)** | Geodesic traveling at proper time $ds^2 = 0$ | Phase propagation passing through $P_1, P_2$ at $1:1$ without consuming proper frames |
 | **Single-Orbit Shift (Holonomy)** | Excess angle from integrating connection $\Gamma$ over a closed loop ($3\pi\kappa/[a(1-e^2)]$ in weak field) | Uncanceled excess phase remaining in $P_1$ after completing a closed loop (coefficient $3\pi$ in weak field) |
-| **Perspective on Gravity and Electromagnetism** | Described separately as spacetime curvature (gravity) and gauge fields (electromagnetism) | Hermitian decomposition of transition operator $\mathcal{M}_n$ (symmetric part $G_{ij}$ and antisymmetric part $F_{ij}$) |
+| **Perspective on Gravity and Electromagnetism** | Described separately as spacetime curvature (gravity) and gauge fields (electromagnetism) | Hermitian decomposition of transition operator $\mathcal{M}n$ (symmetric part $G_{ij}$ and antisymmetric part $F_{ij}$) |
 
-*Note: The coefficients $3\pi$ (perihelion precession) and $2$ (light deflection) in the table are representative examples in the weak-field regime ($\kappa/r \ll 1$) near a spherically symmetric center. Under different symmetries or strong-bias regimes, they take different values corresponding to the respective group structure and $G_{ij}$.*
+Note: The coefficients $3\pi$ (perihelion precession) and $2$ (light deflection) in the table are representative examples in the weak-field regime ($\kappa/r \ll 1$) near a spherically symmetric center. Under different symmetries or strong-bias regimes, they take different values corresponding to the respective group structure and $G_{ij}$.
 
 ---
 
