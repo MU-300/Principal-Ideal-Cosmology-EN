@@ -44,7 +44,7 @@ In this model, what general relativity calls a "null geodesic traveling through 
   When a local projection bias ($\Delta = \kappa / r$) occurs near the Sun, to preserve the total sum of $1$, if one side ($P_2$, the frame-rate side) changes by $-\Delta$, the other side ($P_1$, the spatial-projection side) symmetrically exhibits a change of $+\Delta$.
   * Massive, slow-moving bodies consume most of each step on $P_2$ (maintaining their proper frame), so they barely pick up changes on the $P_1$ side and behave close to the Newtonian approximation (coefficient $1$).
   * By contrast, **light under the null condition** consumes no proper frames and passes straight through at every step with an **equal allocation ($1 : 1$) between $P_1$ and $P_2$**. Consequently, it picks up both the $P_2$-side bias ($1$) and the $P_1$-side bias ($1$) in **equal proportion ($1 : 1$)**, yielding the coefficient **$2$** ($\alpha = \dfrac{2\kappa}{b}$).
-  * *(Note: Because it is an aperiodic, single pass from far away $\to$ near the Sun $\to$ far away, $\pi$ does not appear.)*
+  * *(Note: Because it is an aperiodic, single pass from far away → near the Sun → far away, π does not appear.)*
 
 ## Structural Comparison with Differential Geometry (General Relativity)
 
