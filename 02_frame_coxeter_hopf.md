@@ -61,6 +61,11 @@ As shown in {numref}`fig-cn-sampling-afterimage`, interference fringes in the do
 
 Rather, the two slits define discrete boundary conditions specifying two phase paths (corresponding to $C_n$ phase shifts $\Delta k$ from path-length difference) descending from the higher-dimensional phase space $P_2$ into real space $P_1$. Even a single quantum (discrete step) is sampled and retrieved according to frame rate $C_n$ in synchronization with lattice nodes of the background field $P_2 = 1 - P_1$. As multiple projection histories (afterimages) accumulate on the $P_1$ screen, constructive nodes at integer phase multiples and orthogonally canceled nodes at half-integer multiples ($\pi$ inversion) emerge as interference fringes.
 
+> **Note & Companion Verification (2-Node Extension: Bell's Inequality & CHSH $2\sqrt{2}$)**  
+> Extending the single-node orthogonal projection ($P_1 + P_2 = 1$) and its norm-preserving $\pm 45^\circ$ ($\frac{1}{\sqrt{2}}$) decomposition into two nodes bundled by a single principal ideal yields both **Bell's inequality (CHSH bound $2\sqrt{2}$)** and the **absence of intentional control signaling (no-signaling)** under the sequential frame rate $C_n$—without assuming spacetime metrics or a limiting speed of light.  
+> The full bottom-up derivation from 1 node (double-slit / Malus's law) to 2 nodes (Bell correlation), Q&A, Python verification scripts (`single_slit_projection.py` / `bell_cn_projection.py`), and 300-DPI figures are published in the companion repository:  
+> [MU-300/Non-Metric-Bell-and-Double-Slit](https://github.com/MU-300/Non-Metric-Bell-and-Double-Slit)
+
 ### 2.1.3 Non-Commutativity, Path-Dependent Uniqueness, and the Catalan Observation Filter
 
 Because phase operators in quaternion space are non-commutative ($A B \neq B A$), permuting the order of frame updates introduces a local phase skew. However, this skew is absorbed via twist compensation by the 24 Hurwitz units and settled as a Möbius transformation on a closed phase circle (Conway & Smith, *On Quaternions and Octonions*, Section 5.4).
