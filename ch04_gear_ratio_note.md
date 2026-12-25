@@ -27,7 +27,7 @@ These are elements determined solely by the interlocking (gear ratios) of discre
 | **Perihelion Precession of Planets (e.g., Mercury)** | Closed orbiting trajectory (massive) | **$3\pi$** | **Yes** (because radial oscillation and angular rotation phases accumulate over a periodic $2\pi$ orbit) | Holonomy per orbit ($\frac{3}{2} \times 2\pi$) combining the projection offset onto the spatial plane ($P_1$), clock (frame rate) delay, and radial round-trip | $\Delta \phi = \dfrac{3\pi \kappa}{a(1 - e^2)}$ |
 | **Light Deflection Angle** | Open passing trajectory (null trajectory) | **$2$** | **No** (because it is an aperiodic trajectory arriving from afar, passing once, and departing) | Result of light under the null condition picking up the symmetric response ($-\Delta$ and $+\Delta$) of $P_1 + P_2 = 1$ in equal proportion ($1 : 1$) ($1 + 1 = 2$) | $\alpha = \dfrac{2 \kappa}{b}$ |
 
-*Note: Here, $a$ (semi-major axis), $e$ (eccentricity), and $b$ (closest approach distance) are orbital parameters applied when projecting and reading out the metric-free structure into observational space.*
+*Note: Here, a (semi-major axis), e (eccentricity), and b (closest approach distance) are orbital parameters applied when projecting and reading out the metric-free structure into observational space.*
 
 ---
 
